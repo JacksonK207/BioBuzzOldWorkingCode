@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.pedro;
+/*package org.firstinspires.ftc.teamcode.pedro;
 
 import com.pedropathing.api.Paths;
 import com.pedropathing.api.PoseFactory;
@@ -362,4 +362,4 @@ public class TipAutoRed extends LinearOpMode {
     public Path park() {
         return Paths.curve(shoot4, parkControl1, park).constant(park);
     }
-}
+}*/
